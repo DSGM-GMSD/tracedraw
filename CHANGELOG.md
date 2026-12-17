@@ -40,6 +40,7 @@ full, row-by-row status.
 - PDF and `.ai` files open under their own file's name in the tab and the title bar; they opened under the title stored inside the file, the name of the drawing it was exported from, so ten PDFs exported from one drawing all opened under the same name (#6614).
 - A large drawing at rest, shown from the pieces of the view already drawn, gets its whole-page backdrop as a smaller drawing does; a quick zoom out or a long pan on a large map showed bare white paper where those pieces did not reach until the view was drawn again (#6523).
 - `.cdr` saving (version 16 and later): graded transparency keeps where its run lies in the record of its greys, as files of the program that reads them hold it, and version 16 to 26 uniform transparency holds the value those files have before its amount; objects with a graded or uniform transparency opened solid in that program (#6407).
+- The drop shadow of a picture drawn smaller than its pixels is cast from the reduced copy shown, as the picture is; it was cast from the whole picture, so a page of large photos with shadows kept every photo's full pixels in memory and grew slow to edit, and a picture with fine see-through detail cast a speckled shadow (#6411).
 - Linux (X11): a failing connection to the display while the window's position is read no longer closes the program with an error report; the last position known is used (#6468).
 
 ## 0.61.1 (2026-12-16)
